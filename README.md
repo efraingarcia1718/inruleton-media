@@ -12,3 +12,5 @@ Uploaded by `tools/publish_media.sh` in the studio repo (`efraingarcia1718/roblo
 
 The script refuses files under 3.0 Mbps, and checks that each URL downloads without a login
 (that needs this repository to be **public**; a private repo's release assets need a GitHub login, so Metricool can't fetch them).
+
+`kits/DATE-am.md` / `-pm.md`: the posting kit for that slot (written by `tools/publish_kits.py`), read by the daily phone reminder.
